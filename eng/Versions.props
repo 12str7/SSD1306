@@ -18,6 +18,6 @@
     <MicrosoftExtensionsLoggingPackageVersion>7.0.0</MicrosoftExtensionsLoggingPackageVersion>
     <MicrosoftExtensionsLoggingAbstractionsPackageVersion>7.0.1</MicrosoftExtensionsLoggingAbstractionsPackageVersion>
     <SystemTextJsonPackageVersion>6.0.9</SystemTextJsonPackageVersion>
-    <SystemIOPipelinesVersion>7.0.0</SystemIOPipelinesVersion>
+    <SystemIOPipelinesVersion>10.0.8</SystemIOPipelinesVersion>
   </PropertyGroup>
 </Project>
